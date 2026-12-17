@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Communities</title>
+    <link rel="stylesheet" href="communities.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="logo">
+            <span class="logo-icon">E</span>
+            <span>E-Space</span>
+        </div>
+
+        <div class="header-search">
+            <span>⌕</span>
+            <input type="text" id="topSearch"
+                placeholder="Search communities, interests...">
+        </div>
+
+        <div class="header-right">
+            <div class="dropdown">
+                <button class="my-communities-btn" id="communityMenuBtn">
+                    My Communities
+                    <svg class="arrow" viewBox="0 0 24 24">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+
+                <div class="dropdown-menu" id="communityDropdown">
+                    <a href="#" id="createCommunity">
+                        <span>＋</span> Create a Community
+                    </a>
+                    <a href="#" id="manageCommunity">
+                        <span>⚙</span> Manage My Communities
+                    </a>
+                </div>
+            </div>
+
+            <a href="profile.html" class="profile-circle">P</a>
+        </div>
+    </header>
+
+    <div class="page-layout">
+
+        <aside class="sidebar">
+            <nav>
+                <a href="index.html"><span>⌂</span> Home</a>
+                <a href="notifications.html"><span>♧</span> Notifications</a>
+                <a href="communities.html" class="active">
+                    <span>♧</span> Communities
+                </a>
+                <a href="events.html"><span>▣</span> Events</a>
+                <a href="messages.html"><span>✉</span> Messages</a>
+                <a href="business.html"><span>▤</span> Local Businesses</a>
+                <a href="profile.html"><span>◉</span> Profile</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Connecting Enugu, one community at a time.</p>
+                <span>© 2026 E-Space</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <section class="welcome-banner">
+                <div class="welcome-text">
+                    <span class="eyebrow">YOUR PEOPLE. YOUR PLACE.</span>
+                    <h1>Find your community.</h1>
+                    <p>
+                        Connect with people who share your interests,
+                        discover local groups and build meaningful relationships
+                        across Enugu State.
+                    </p>
+                </div>
+                <div class="welcome-icon">♧</div>
+            </section>
+
+            <!-- SEARCH -->
+            <section class="search-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Discover Communities</h2>
+                        <p>Find a group that feels like home.</p>
+                    </div>
+                </div>
+
+                <div class="main-search">
+                    <span>⌕</span>
+                    <input type="text" id="communitySearch"
+                        placeholder="Search by community name or interest...">
+                </div>
+
+                <!-- CATEGORY FILTERS -->
+                <div class="filter-area">
+                    <span class="filter-label">Explore by category</span>
+
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">
+                            All Communities
+                        </button>
+                        <button class="filter-btn" data-category="business">
+                            Business
+                        </button>
+                        <button class="filter-btn" data-category="education">
+                            Education
+                        </button>
+                        <button class="filter-btn" data-category="sports">
+                            Sports
+                        </button>
+                        <button class="filter-btn" data-category="entertainment">
+                            Entertainment
+                        </button>
+                        <button class="filter-btn" data-category="neighbourhoods">
+                            Neighbourhoods
+                        </button>
+                        <button class="filter-btn" data-category="lifestyle">
+                            Lifestyle
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MY COMMUNITIES -->
+            <section class="community-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>My Communities</h2>
+                        <p>Communities you are already part of.</p>
+                    </div>
+                    <span class="section-count" id="myCount">3 communities</span>
+                </div>
+
+                <div class="community-grid" id="myCommunityGrid">
+
+                    <article class="community-card"
+                        data-category="neighbourhoods"
+                        data-search="enugu city connect neighbourhood local residents city people">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85"
+                                alt="City skyline">
+                            <span class="image-tag">Neighbourhoods</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu City Connect</h3>
+                            <p>Stay connected with people, places and happenings around Enugu.</p>
+                            <div class="community-meta">
+                                <span>◉ 2.4k members</span>
+                                <span class="joined">✓ Joined</span>
+                            </div>
+                            <a href="#" class="view-community">View Community →</a>
+                        </div>
+                    </article>
+
+                    <article class="community-card"
+                        data-category="business"
+                        data-search="enugu entrepreneurs business owners startups networking">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                                alt="Business people working together">
+                            <span class="image-tag">Business</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu Entrepreneurs</h3>
+                            <p>A space for business owners, founders and ambitious minds.</p>
+                            <div class="community-meta">
+                                <span>◉ 1.8k members</span>
+                                <span class="joined">✓ Joined</span>
+                            </div>
+                            <a href="#" class="view-community">View Community →</a>
+                        </div>
+                    </article>
+
+                    <article class="community-card"
+                        data-category="education"
+                        data-search="enugu students hub education students learning campus">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85"
+                                alt="Students studying together">
+                            <span class="image-tag">Education</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu Students Hub</h3>
+                            <p>Meet students, share ideas and discover learning opportunities.</p>
+                            <div class="community-meta">
+                                <span>◉ 3.1k members</span>
+                                <span class="joined">✓ Joined</span>
+                            </div>
+                            <a href="#" class="view-community">View Community →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- FEATURED COMMUNITIES -->
+            <section class="community-section featured-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Featured Communities</h2>
+                        <p>Discover more groups around Enugu State.</p>
+                    </div>
+                    <span class="section-count" id="featuredCount">4 communities</span>
+                </div>
+
+                <div class="community-grid" id="featuredCommunityGrid">
+
+                    <article class="community-card"
+                        data-category="sports"
+                        data-search="enugu sports community football fitness athletes games">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85"
+                                alt="Football players on a field">
+                            <span class="image-tag">Sports</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu Sports Community</h3>
+                            <p>For sports lovers, athletes, football fans and fitness enthusiasts.</p>
+                            <div class="community-meta">
+                                <span>◉ 4.2k members</span>
+                                <span class="open-tag">Open Community</span>
+                            </div>
+                            <a href="#" class="view-community">Explore Community →</a>
+                        </div>
+                    </article>
+
+                    <article class="community-card"
+                        data-category="entertainment"
+                        data-search="enugu creative circle entertainment music artists film creators">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=900&q=85"
+                                alt="Live music event">
+                            <span class="image-tag">Entertainment</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu Creative Circle</h3>
+                            <p>Connect with musicians, artists, performers and content creators.</p>
+                            <div class="community-meta">
+                                <span>◉ 1.6k members</span>
+                                <span class="open-tag">Open Community</span>
+                            </div>
+                            <a href="#" class="view-community">Explore Community →</a>
+                        </div>
+                    </article>
+
+                    <article class="community-card"
+                        data-category="lifestyle"
+                        data-search="enugu lifestyle and wellness health fitness food fashion">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=85"
+                                alt="Friends spending time together">
+                            <span class="image-tag">Lifestyle</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>Enugu Lifestyle Circle</h3>
+                            <p>Share experiences about food, wellness, fashion and everyday life.</p>
+                            <div class="community-meta">
+                                <span>◉ 980 members</span>
+                                <span class="open-tag">Open Community</span>
+                            </div>
+                            <a href="#" class="view-community">Explore Community →</a>
+                        </div>
+                    </article>
+
+                    <article class="community-card"
+                        data-category="neighbourhoods"
+                        data-search="neighbourhood watch community safety residents">
+                        <div class="community-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=85"
+                                alt="Residential neighbourhood">
+                            <span class="image-tag">Neighbourhoods</span>
+                        </div>
+                        <div class="community-info">
+                            <h3>My Neighbourhood</h3>
+                            <p>Meet your neighbours, share local updates and support your area.</p>
+                            <div class="community-meta">
+                                <span>◉ 760 members</span>
+                                <span class="open-tag">Open Community</span>
+                            </div>
+                            <a href="#" class="view-community">Explore Community →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="no-results" id="noResults">
+                    <div class="no-results-icon">⌕</div>
+                    <h3>No communities found</h3>
+                    <p>Try another search or choose a different category.</p>
+                    <button id="resetFilters">Clear search and filters</button>
+                </div>
+            </section>
+
+            <!-- CREATE COMMUNITY -->
+            <section class="create-banner">
+                <div>
+                    <h2>Have a community in mind?</h2>
+                    <p>Bring people together and create a space for your interests.</p>
+                </div>
+                <button id="createCommunityBottom">＋ Create Community</button>
+            </section>
+
+            <footer class="page-footer">
+                <p>© 2026 E-Space · Connecting Enugu</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="communities.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Your Account</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <header class="account-header">
+        <a href="index.html" class="logo">e<span>space</span></a>
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </header>
+
+    <main class="account-layout">
+
+        <!-- LEFT SIDE: ENUGU MAP -->
+        <section class="map-section">
+
+            <div class="map-heading">
+                <p class="eyebrow">ONE CITY. ONE COMMUNITY.</p>
+                <h1>Connect with<br><span>your people.</span></h1>
+                <p>
+                    Your space to meet people, discover businesses,
+                    share experiences and stay connected to Enugu.
+                </p>
+            </div>
+
+            <div class="map-container">
+
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Enugu_blank.svg"
+                    alt="Map outline of Enugu State"
+                    class="enugu-map"
+                >
+
+                <!-- FIVE SIGNAL POINTS -->
+                <div class="signal signal-one">
+                    <span class="signal-wave"></span>
+                    <span class="signal-dot"></span>
+                    <small>Enugu</small>
+                </div>
+
+                <div class="signal signal-two">
+                    <span class="signal-wave"></span>
+                    <span class="signal-dot"></span>
+                    <small>Nsukka</small>
+                </div>
+
+                <div class="signal signal-three">
+                    <span class="signal-wave"></span>
+                    <span class="signal-dot"></span>
+                    <small>Udi</small>
+                </div>
+
+                <div class="signal signal-four">
+                    <span class="signal-wave"></span>
+                    <span class="signal-dot"></span>
+                    <small>Agbani</small>
+                </div>
+
+                <div class="signal signal-five">
+                    <span class="signal-wave"></span>
+                    <span class="signal-dot"></span>
+                    <small>Oji River</small>
+                </div>
+
+            </div>
+
+            <div class="map-caption">
+                <span class="live-indicator"></span>
+                <p>Bringing Enugu closer, one connection at a time.</p>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDE: ACCOUNT FORM -->
+        <section class="form-section">
+
+            <div class="form-card">
+
+                <div class="form-intro">
+                    <p class="eyebrow">WELCOME TO E-SPACE</p>
+                    <h2>Your space starts here.</h2>
+                    <p>Sign in or create an account to join the community.</p>
+                </div>
+
+                <!-- CSS ONLY FORM SWITCH -->
+                <input type="radio" name="account-tab"
+                       id="signin-tab" checked>
+
+                <input type="radio" name="account-tab"
+                       id="signup-tab">
+
+                <div class="tab-buttons">
+                    <label for="signin-tab">Sign In</label>
+                    <label for="signup-tab">Create Account</label>
+                </div>
+
+
+                <!-- SIGN IN FORM -->
+                <div class="signin-form">
+
+                    <form action="#" method="post">
+
+                        <label for="login-email">Email Address</label>
+                        <input
+                            type="email"
+                            id="login-email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="login-password">Password</label>
+                        <input
+                            type="password"
+                            id="login-password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <div class="form-options">
+                            <label class="remember">
+                                <input type="checkbox" name="remember">
+                                Remember me
+                            </label>
+
+                            <a href="#forgot-password">Forgot password?</a>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Sign In to E-Space →
+                        </button>
+
+                    </form>
+
+                    <p class="switch-text">
+                        Haven't registered yet?
+                        <label for="signup-tab">Click here to sign up</label>
+                    </p>
+
+                </div>
+
+
+                <!-- SIGN UP FORM -->
+                <div class="signup-form">
+
+                    <form action="#" method="post">
+
+                        <label for="fullname">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                        <label for="signup-email">Email Address</label>
+                        <input
+                            type="email"
+                            id="signup-email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="signup-password">Create Password</label>
+                        <input
+                            type="password"
+                            id="signup-password"
+                            name="password"
+                            placeholder="Create a password"
+                            required
+                        >
+
+                        <label for="location">Your Area in Enugu</label>
+                        <select id="location" name="location" required>
+                            <option value="">Select your area</option>
+                            <option>Enugu North</option>
+                            <option>Enugu South</option>
+                            <option>Enugu East</option>
+                            <option>Nsukka</option>
+                            <option>Udi</option>
+                            <option>Agbani</option>
+                            <option>Oji River</option>
+                            <option>Other</option>
+                        </select>
+
+                        <button type="submit" class="submit-btn">
+                            Create My Account →
+                        </button>
+
+                    </form>
+
+                    <p class="switch-text">
+                        Already have an account?
+                        <label for="signin-tab">Sign in here</label>
+                    </p>
+
+                </div>
+
+                <p class="terms">
+                    By continuing, you agree to E-Space's
+                    Terms of Service and Privacy Policy.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

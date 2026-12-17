@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Notifications</title>
+    <link rel="stylesheet" href="notifications.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="logo">e<span>space</span></a>
+
+    <div class="top-search">
+        <input type="search" placeholder="Search E-Space...">
+    </div>
+
+    <div class="top-actions">
+        <a href="notifications.html" class="notification-link active-bell">
+            ♧ <span>4</span>
+        </a>
+        <div class="user-avatar">P</div>
+    </div>
+</header>
+
+<div class="page-layout">
+
+    <aside class="sidebar">
+        <p class="side-heading">MENU</p>
+        <a href="index.html">⌂ <span>Home</span></a>
+        <a href="#">⌕ <span>Explore</span></a>
+        <a href="communities.html">◉ <span>Communities</span></a>
+        <a href="events.html">▣ <span>Events</span></a>
+        <a href="#">▤ <span>Businesses</span></a>
+        <a href="#">▧ <span>Enugu Updates</span></a>
+
+        <p class="side-heading personal">PERSONAL</p>
+        <a href="messages.html">✉ <span>Messages</span></a>
+        <a href="profile.html">♙ <span>My Profile</span></a>
+        <a href="#">⚙ <span>Settings</span></a>
+    </aside>
+
+    <main class="notifications-main">
+
+        <section class="notification-heading">
+            <div>
+                <p class="eyebrow">YOUR ACTIVITY CENTRE</p>
+                <h1>Notifications</h1>
+                <p>Stay up to date with what's happening around your E-Space community.</p>
+            </div>
+
+            <a href="#all-notifications" class="mark-read">Mark all as read</a>
+        </section>
+
+        <section class="notification-summary">
+            <div>
+                <span class="summary-number">4</span>
+                <span class="summary-label">Unread notifications</span>
+            </div>
+            <div class="summary-icon">🔔</div>
+        </section>
+
+        <section class="notification-filters">
+            <a href="#all-notifications" class="selected">All <span>8</span></a>
+            <a href="#unread">Unread</a>
+            <a href="#mentions">Mentions</a>
+            <a href="#social">Social</a>
+            <a href="#events">Events</a>
+        </section>
+
+        <section class="notification-list" id="all-notifications">
+
+            <div class="notification-date">TODAY</div>
+
+            <article class="notification-item unread" id="unread">
+                <div class="notification-icon green">♥</div>
+                <div class="notification-content">
+                    <p><strong>Chinedu Okafor</strong> liked your post.</p>
+                    <span>Your post about Enugu's new business opportunities received a like.</span>
+                    <time>5 minutes ago</time>
+                </div>
+                <span class="unread-indicator"></span>
+            </article>
+
+            <article class="notification-item unread" id="mentions">
+                <div class="notification-icon blue">↗</div>
+                <div class="notification-content">
+                    <p><strong>Adaeze Eze</strong> mentioned you in a comment.</p>
+                    <span>"@Promise, what do you think about this idea?"</span>
+                    <time>25 minutes ago</time>
+                </div>
+                <span class="unread-indicator"></span>
+            </article>
+
+            <article class="notification-item unread">
+                <div class="notification-icon purple">✉</div>
+                <div class="notification-content">
+                    <p>You have a new message from <strong>Emeka Nwosu.</strong></p>
+                    <span>Hey, are you attending the community hangout?</span>
+                    <time>1 hour ago</time>
+                </div>
+                <span class="unread-indicator"></span>
+            </article>
+
+            <article class="notification-item unread">
+                <div class="notification-icon orange">◉</div>
+                <div class="notification-content">
+                    <p><strong>Enugu Entrepreneurs</strong> has a new discussion.</p>
+                    <span>Small businesses in Enugu: share your ideas and experiences.</span>
+                    <time>2 hours ago</time>
+                </div>
+                <span class="unread-indicator"></span>
+            </article>
+
+            <div class="notification-date">YESTERDAY</div>
+
+            <article class="notification-item" id="events">
+                <div class="notification-icon orange">▣</div>
+                <div class="notification-content">
+                    <p>Reminder: <strong>Enugu Community Hangout</strong></p>
+                    <span>Don't forget! The event is coming up this Saturday.</span>
+                    <time>Yesterday · 4:30 PM</time>
+                </div>
+            </article>
+
+            <article class="notification-item">
+                <div class="notification-icon green">♧</div>
+                <div class="notification-content">
+                    <p><strong>Enugu City Connect</strong> welcomed a new member.</p>
+                    <span>There are now 2,450 members in this community.</span>
+                    <time>Yesterday · 2:15 PM</time>
+                </div>
+            </article>
+
+            <article class="notification-item">
+                <div class="notification-icon blue">🏛</div>
+                <div class="notification-content">
+                    <p><strong>Enugu Government Update</strong></p>
+                    <span>A new public announcement has been shared. Visit Enugu Updates to read more.</span>
+                    <time>Yesterday · 11:20 AM</time>
+                </div>
+            </article>
+
+            <article class="notification-item" id="social">
+                <div class="notification-icon purple">★</div>
+                <div class="notification-content">
+                    <p><strong>Local Business Spotlight</strong></p>
+                    <span>A new restaurant has been featured in the Enugu business community.</span>
+                    <time>Yesterday · 9:00 AM</time>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="notification-settings">
+            <div>
+                <h2>Manage your notifications</h2>
+                <p>Choose the updates you want to receive and stay in control of your activity.</p>
+            </div>
+            <a href="#settings">Notification Settings →</a>
+        </section>
+
+        <footer class="page-footer">
+            © 2026 E-Space · Built for Enugu
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Businesses | E-Space</title>
+    <link rel="stylesheet" href="business.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+
+        <a href="index.html" class="logo">e<span>space</span></a>
+
+        <div class="header-search">
+            <span>⌕</span>
+            <input type="text" id="headerSearch"
+                placeholder="Search businesses and shops...">
+        </div>
+
+        <div class="header-right">
+
+            <!-- MY SHOP DROPDOWN -->
+            <div class="my-shop-dropdown">
+
+                <button class="my-shop-button" id="shopMenuButton"
+                    type="button" aria-expanded="false">
+
+                    <span>My Shop</span>
+
+                    <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                        <path d="M6 9l6 6 6-6"></path>
+                    </svg>
+
+                </button>
+
+                <div class="shop-dropdown-menu" id="shopDropdown">
+
+                    <button type="button" id="openShopOption">
+                        <span>＋</span> Open a Shop
+                    </button>
+
+                    <button type="button" id="closeShopOption">
+                        <span>−</span> Close My Shop
+                    </button>
+
+                </div>
+
+            </div>
+
+            <a href="notifications.html" title="Notifications">♧</a>
+            <a href="messages.html" title="Messages">✉</a>
+            <a href="profile.html" class="user-avatar">P</a>
+
+        </div>
+
+    </header>
+
+    <!-- PAGE LAYOUT -->
+    <div class="page-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <p class="sidebar-heading">MENU</p>
+
+            <a href="index.html" class="side-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="explore.html" class="side-link">
+                <span>⌕</span> Explore
+            </a>
+
+            <a href="communities.html" class="side-link">
+                <span>♧</span> Communities
+            </a>
+
+            <a href="messages.html" class="side-link">
+                <span>✉</span> Messages
+            </a>
+
+            <a href="events.html" class="side-link">
+                <span>▣</span> Events
+            </a>
+
+            <a href="business.html" class="side-link active">
+                <span>▤</span> Businesses
+            </a>
+
+            <a href="notifications.html" class="side-link">
+                <span>♢</span> Notifications
+            </a>
+
+            <a href="profile.html" class="side-link">
+                <span>◎</span> My Profile
+            </a>
+
+            <div class="sidebar-note">
+                <span>💚</span>
+                <h4>Support Local</h4>
+                <p>
+                    Discover businesses and support entrepreneurs
+                    across Enugu.
+                </p>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="business-main">
+
+            <!-- HERO -->
+            <section class="business-hero">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">E-SPACE MARKETPLACE</span>
+
+                    <h1>
+                        Shop Local.
+                        <span>Support Enugu.</span>
+                    </h1>
+
+                    <p>
+                        Discover amazing local businesses, explore their
+                        products and connect with entrepreneurs in your
+                        community.
+                    </p>
+
+                    <a href="#all-shops" class="hero-button">
+                        Explore Businesses →
+                    </a>
+
+                </div>
+
+                <div class="hero-decoration">
+                    <div class="decoration-circle circle-one"></div>
+                    <div class="decoration-circle circle-two"></div>
+                    <div class="shopping-icon">🛍️</div>
+                </div>
+
+            </section>
+
+            <!-- BUSINESS SECTION -->
+            <section class="business-section" id="all-shops">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">DISCOVER LOCAL BUSINESSES</span>
+                        <h2>Find Your Next Favourite Shop</h2>
+                        <p>Explore businesses featured on E-Space.</p>
+                    </div>
+
+                    <span class="shop-total">3 FEATURED SHOPS</span>
+
+                </div>
+
+                <!-- SECOND SEARCH -->
+                <div class="shop-search">
+                    <span>⌕</span>
+                    <input type="text" id="shopSearch"
+                        placeholder="Find a shop or business...">
+                </div>
+
+                <!-- CATEGORY FILTERS -->
+                <div class="filter-area">
+
+                    <div>
+                        <h3>Browse Categories</h3>
+                        <p>Choose a category to discover shops.</p>
+                    </div>
+
+                    <div class="filter-list">
+
+                        <button class="filter active" data-filter="all">
+                            All Shops
+                        </button>
+
+                        <button class="filter" data-filter="fashion">
+                            Fashion
+                        </button>
+
+                        <button class="filter" data-filter="beauty">
+                            Beauty
+                        </button>
+
+                        <button class="filter" data-filter="electronics">
+                            Electronics
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- THREE SHOPS -->
+                <div class="shop-grid">
+
+                    <!-- BESTSELLER PERFUME -->
+                    <div class="shop-card"
+                        data-category="beauty"
+                        data-search="bestseller perfume fragrances body sprays beauty scents">
+
+                        <div class="shop-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=900&h=650&fit=crop"
+                                alt="Perfume collection">
+
+                            <span class="featured-tag">FEATURED SHOP</span>
+
+                        </div>
+
+                        <div class="shop-info">
+
+                            <div class="shop-category">BEAUTY & FRAGRANCE</div>
+
+                            <h3>Bestseller Perfume</h3>
+
+                            <p>
+                                Discover beautiful fragrances, luxury
+                                perfumes and everyday body sprays.
+                            </p>
+
+                            <div class="shop-meta">
+                                <span>📍 Enugu, Nigeria</span>
+                                <span>15 Products</span>
+                            </div>
+
+                            <a href="bestseller.html"
+                                class="visit-button">
+                                Visit Shop <span>→</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- FASHION AVENUE -->
+                    <div class="shop-card"
+                        data-category="fashion"
+                        data-search="fashion avenue clothing shoes bags accessories outfits">
+
+                        <div class="shop-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&h=650&fit=crop"
+                                alt="Fashion collection">
+
+                            <span class="featured-tag">FEATURED SHOP</span>
+
+                        </div>
+
+                        <div class="shop-info">
+
+                            <div class="shop-category">FASHION & STYLE</div>
+
+                            <h3>Fashion Avenue</h3>
+
+                            <p>
+                                Explore stylish outfits, footwear, bags
+                                and accessories for every occasion.
+                            </p>
+
+                            <div class="shop-meta">
+                                <span>📍 Enugu, Nigeria</span>
+                                <span>15 Products</span>
+                            </div>
+
+                            <a href="fashion.html"
+                                class="visit-button">
+                                Visit Shop <span>→</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- TECH HUB -->
+                    <div class="shop-card"
+                        data-category="electronics"
+                        data-search="tech hub phones gadgets electronics computers headphones accessories">
+
+                        <div class="shop-image">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=900&h=650&fit=crop"
+                                alt="Technology gadgets">
+
+                            <span class="featured-tag">FEATURED SHOP</span>
+
+                        </div>
+
+                        <div class="shop-info">
+
+                            <div class="shop-category">TECHNOLOGY</div>
+
+                            <h3>Tech Hub</h3>
+
+                            <p>
+                                Find phones, computers, headphones and
+                                useful gadgets for everyday life.
+                            </p>
+
+                            <div class="shop-meta">
+                                <span>📍 Enugu, Nigeria</span>
+                                <span>15 Products</span>
+                            </div>
+
+                            <a href="techhub.html"
+                                class="visit-button">
+                                Visit Shop <span>→</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- NO RESULTS -->
+                <div class="no-shops" id="noShops">
+
+                    <div class="empty-icon">🔍</div>
+
+                    <h3>No shops found</h3>
+
+                    <p>
+                        We couldn't find a business matching your search.
+                    </p>
+
+                    <button id="resetSearch" type="button">
+                        Show All Shops
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- BOTTOM BANNER -->
+            <section class="business-banner">
+
+                <div>
+                    <span>GROW WITH E-SPACE</span>
+
+                    <h2>Every local business deserves to be seen.</h2>
+
+                    <p>
+                        E-Space brings Enugu communities and local
+                        businesses closer together.
+                    </p>
+                </div>
+
+                <div class="banner-icon">🏪</div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="business-footer">
+
+                <p>
+                    © 2026 E-Space | Connecting Enugu, One Community at a Time.
+                </p>
+
+                <a href="index.html">Back to Home</a>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="business.js"></script>
+
+</body>
+</html>

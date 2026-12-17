@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestseller Perfume | E-Space</title>
+    <link rel="stylesheet" href="bestseller.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <a href="index.html" class="logo">e<span>space</span></a>
+
+        <div class="header-search">
+            <span>⌕</span>
+            <input type="text" placeholder="Search products...">
+        </div>
+
+        <div class="header-right">
+            <a href="notifications.html">♧</a>
+            <a href="messages.html">✉</a>
+            <a href="profile.html" class="user-avatar">P</a>
+        </div>
+    </header>
+
+    <main class="shop-page">
+
+        <a href="business.html" class="back-link">← Back to Businesses</a>
+
+        <!-- SHOP COVER -->
+        <section class="shop-cover">
+            <img
+                src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=1400&h=500&fit=crop"
+                alt="Perfume collection">
+
+            <div class="cover-overlay">
+                <span class="shop-label">E-SPACE FEATURED SHOP</span>
+                <h1>Bestseller Perfume</h1>
+                <p>Your fragrance. Your identity. Your style.</p>
+                <span class="shop-location">📍 Enugu, Nigeria</span>
+            </div>
+        </section>
+
+        <!-- SHOP INFORMATION -->
+        <section class="shop-information">
+            <div>
+                <h2>Welcome to Bestseller Perfume</h2>
+                <p>
+                    Explore our collection of luxury fragrances,
+                    body sprays and everyday scents.
+                    Select your favourites and view your estimated total.
+                </p>
+            </div>
+
+            <div class="shop-stats">
+                <div>
+                    <strong>15</strong>
+                    <span>Products</span>
+                </div>
+                <div>
+                    <strong>100%</strong>
+                    <span>Demo Shop</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT AREA -->
+        <section class="marketplace">
+
+            <div class="products-area">
+
+                <div class="products-heading">
+                    <div>
+                        <span class="eyebrow">THE COLLECTION</span>
+                        <h2>Explore Our Products</h2>
+                        <p>Choose the products you would like to add to your selection.</p>
+                    </div>
+
+                    <span class="product-count">15 PRODUCTS</span>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+                    <!-- JavaScript generates the 15 products here -->
+                </div>
+
+            </div>
+
+            <!-- SELECTION PANEL -->
+            <aside class="selection-panel">
+
+                <div class="selection-heading">
+                    <div>
+                        <span class="eyebrow">YOUR SELECTION</span>
+                        <h2>Selected Items</h2>
+                    </div>
+                    <span class="cart-icon">🛍️</span>
+                </div>
+
+                <p class="selection-description">
+                    Your chosen products will appear here.
+                </p>
+
+                <div id="selectedItems" class="selected-items">
+                    <div class="empty-selection">
+                        <span>🛍️</span>
+                        <p>No products selected yet.</p>
+                        <small>Choose a perfume to get started.</small>
+                    </div>
+                </div>
+
+                <div class="selection-total">
+                    <span>Total Estimated Value</span>
+                    <strong id="grandTotal">₦0</strong>
+                </div>
+
+                <button class="clear-button" id="clearSelection">
+                    Clear Selection
+                </button>
+
+                <div class="demo-notice">
+                    <strong>Demo Marketplace</strong>
+                    <p>
+                        This is a demonstration of E-Space shopping.
+                        No purchases, orders or payments are processed.
+                    </p>
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer class="shop-footer">
+            <p>© 2026 E-Space | Connecting Enugu, One Community at a Time.</p>
+            <a href="business.html">Explore Other Businesses</a>
+        </footer>
+
+    </main>
+
+    <script src="bestseller.js"></script>
+</body>
+</html>

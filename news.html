@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | News & Updates</title>
+    <link rel="stylesheet" href="news.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="logo">
+            <span class="logo-icon">E</span>
+            <span>E-Space</span>
+        </div>
+
+        <div class="header-search">
+            <span>⌕</span>
+            <input type="text" id="topSearch"
+                placeholder="Search news and updates...">
+        </div>
+
+        <div class="header-right">
+            <div class="dropdown">
+                <button class="news-menu-btn" id="newsMenuBtn">
+                    News Centre
+                    <svg class="arrow" viewBox="0 0 24 24">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+
+                <div class="dropdown-menu" id="newsDropdown">
+                    <a href="#" id="submitNews">＋ Submit News</a>
+                    <a href="#" id="savedNews">♡ Saved Articles</a>
+                </div>
+            </div>
+
+            <a href="profile.html" class="profile-circle">P</a>
+        </div>
+    </header>
+
+    <div class="page-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <nav>
+                <a href="index.html"><span>⌂</span> Home</a>
+                <a href="notifications.html"><span>♧</span> Notifications</a>
+                <a href="communities.html"><span>♧</span> Communities</a>
+                <a href="events.html"><span>▣</span> Events</a>
+                <a href="news.html" class="active"><span>▤</span> News & Updates</a>
+                <a href="messages.html"><span>✉</span> Messages</a>
+                <a href="business.html"><span>▣</span> Local Businesses</a>
+                <a href="profile.html"><span>◉</span> Profile</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay informed. Stay connected.</p>
+                <span>© 2026 E-Space</span>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HERO -->
+            <section class="news-hero">
+                <div class="hero-text">
+                    <span class="eyebrow">E-SPACE INFORMATION CENTRE</span>
+                    <h1>What's happening in Enugu?</h1>
+                    <p>
+                        Your space for important announcements, local stories,
+                        public information and updates from across Enugu State.
+                    </p>
+                </div>
+
+                <div class="hero-symbol">▤</div>
+            </section>
+
+            <!-- SEARCH AND FILTER -->
+            <section class="search-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Explore the News</h2>
+                        <p>Find the stories and updates that matter to you.</p>
+                    </div>
+                </div>
+
+                <div class="main-search">
+                    <span>⌕</span>
+                    <input type="text" id="newsSearch"
+                        placeholder="Search headlines, topics or keywords...">
+                </div>
+
+                <div class="filter-area">
+                    <span class="filter-label">Browse by category</span>
+
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All News</button>
+                        <button class="filter-btn" data-category="government">Government</button>
+                        <button class="filter-btn" data-category="education">Education</button>
+                        <button class="filter-btn" data-category="business">Business</button>
+                        <button class="filter-btn" data-category="community">Community</button>
+                        <button class="filter-btn" data-category="health">Health</button>
+                        <button class="filter-btn" data-category="security">Security</button>
+                        <button class="filter-btn" data-category="sports">Sports</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TOP STORIES -->
+            <section class="news-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Top Stories</h2>
+                        <p>Featured stories from around the state.</p>
+                    </div>
+                    <span class="section-count" id="topCount">3 stories</span>
+                </div>
+
+                <div class="top-stories-grid">
+
+                    <article class="top-story news-card"
+                        data-category="government"
+                        data-search="enugu government development infrastructure road projects">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+                                alt="Modern city buildings">
+                            <span class="category-tag">Government</span>
+                        </div>
+                        <div class="story-content">
+                            <span class="story-date">SAMPLE FEATURED STORY</span>
+                            <h3>Enugu's Development and the Future of Our Communities</h3>
+                            <p>
+                                A sample feature exploring how public infrastructure
+                                and community development can shape the future of Enugu.
+                            </p>
+                            <button class="read-more" data-article="0">
+                                Read Full Update →
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="top-story news-card"
+                        data-category="education"
+                        data-search="education students learning schools opportunities">
+                        <div class="story-image">
+                            <img src="students-community.jpg"
+                                alt="University students">
+                            <span class="category-tag">Education</span>
+                        </div>
+                        <div class="story-content">
+                            <span class="story-date">SAMPLE FEATURED STORY</span>
+                            <h3>Creating More Opportunities for Students in Enugu</h3>
+                            <p>
+                                A sample story about education, student development
+                                and opportunities for young people.
+                            </p>
+                            <button class="read-more" data-article="1">
+                                Read Full Update →
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="top-story news-card"
+                        data-category="business"
+                        data-search="business entrepreneurs small businesses local economy">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85"
+                                alt="Business meeting">
+                            <span class="category-tag">Business</span>
+                        </div>
+                        <div class="story-content">
+                            <span class="story-date">SAMPLE FEATURED STORY</span>
+                            <h3>Supporting Small Businesses Across Enugu State</h3>
+                            <p>
+                                A sample feature on local businesses, entrepreneurship
+                                and the importance of supporting home-grown enterprises.
+                            </p>
+                            <button class="read-more" data-article="2">
+                                Read Full Update →
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- LATEST UPDATES -->
+            <section class="news-section latest-section">
+                <div class="section-heading">
+                    <div>
+                        <h2>Latest Updates</h2>
+                        <p>More stories and information worth reading.</p>
+                    </div>
+                    <span class="section-count" id="latestCount">5 updates</span>
+                </div>
+
+                <div class="latest-news-list">
+
+                    <article class="latest-news-card news-card"
+                        data-category="community"
+                        data-search="community sanitation clean environment residents neighbourhood">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=500&q=85"
+                            alt="Community environmental cleanup">
+                        <div class="latest-info">
+                            <span class="small-category">COMMUNITY</span>
+                            <h3>Building Cleaner and Healthier Neighbourhoods</h3>
+                            <p>
+                                A sample community update on environmental awareness
+                                and keeping neighbourhoods clean.
+                            </p>
+                            <span class="latest-date">Sample update · 5 min read</span>
+                        </div>
+                        <button class="read-icon" data-article="3" aria-label="Read update">→</button>
+                    </article>
+
+                    <article class="latest-news-card news-card"
+                        data-category="health"
+                        data-search="health wellness medical healthcare awareness">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=500&q=85"
+                            alt="Healthcare professional">
+                        <div class="latest-info">
+                            <span class="small-category">HEALTH</span>
+                            <h3>Why Health Awareness Matters in Every Community</h3>
+                            <p>
+                                A sample public information story about healthy living
+                                and community health awareness.
+                            </p>
+                            <span class="latest-date">Sample update · 4 min read</span>
+                        </div>
+                        <button class="read-icon" data-article="4" aria-label="Read update">→</button>
+                    </article>
+
+                    <article class="latest-news-card news-card"
+                        data-category="security"
+                        data-search="security safety emergency neighbourhood awareness">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=500&q=85"
+                            alt="City at night">
+                        <div class="latest-info">
+                            <span class="small-category">SECURITY</span>
+                            <h3>Community Awareness and Neighbourhood Safety</h3>
+                            <p>
+                                A sample article about residents working together
+                                to promote safety and awareness.
+                            </p>
+                            <span class="latest-date">Sample update · 3 min read</span>
+                        </div>
+                        <button class="read-icon" data-article="5" aria-label="Read update">→</button>
+                    </article>
+
+                    <article class="latest-news-card news-card"
+                        data-category="sports"
+                        data-search="sports football athletes youth competition">
+                        <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=500&q=85"
+                            alt="Football match">
+                        <div class="latest-info">
+                            <span class="small-category">SPORTS</span>
+                            <h3>Encouraging Young Talent Through Sports</h3>
+                            <p>
+                                A sample story celebrating sports, teamwork
+                                and opportunities for young athletes.
+                            </p>
+                            <span class="latest-date">Sample update · 4 min read</span>
+                        </div>
+                        <button class="read-icon" data-article="6" aria-label="Read update">→</button>
+                    </article>
+
+                    <article class="latest-news-card news-card"
+                        data-category="business"
+                        data-search="local business market entrepreneurs economy trade">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=500&q=85"
+                            alt="Small business transaction">
+                        <div class="latest-info">
+                            <span class="small-category">BUSINESS</span>
+                            <h3>Why Buying Local Can Strengthen Enugu's Economy</h3>
+                            <p>
+                                A sample article about local shopping, small businesses
+                                and supporting entrepreneurs.
+                            </p>
+                            <span class="latest-date">Sample update · 3 min read</span>
+                        </div>
+                        <button class="read-icon" data-article="7" aria-label="Read update">→</button>
+                    </article>
+
+                </div>
+
+                <div class="no-results" id="noResults">
+                    <div class="empty-icon">⌕</div>
+                    <h3>No updates found</h3>
+                    <p>Try a different keyword or select another category.</p>
+                    <button id="resetFilters">Clear Search and Filters</button>
+                </div>
+            </section>
+
+            <footer class="page-footer">
+                © 2026 E-Space · Connecting Enugu
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- FULL ARTICLE READER -->
+    <div class="article-overlay" id="articleOverlay">
+        <div class="article-reader">
+            <button class="close-article" id="closeArticle">×</button>
+            <img src="" alt="" id="articleImage" class="reader-image">
+
+            <div class="reader-content">
+                <span class="reader-category" id="articleCategory"></span>
+                <h1 id="articleTitle"></h1>
+                <p class="reader-date" id="articleDate"></p>
+                <div class="reader-body" id="articleBody"></div>
+
+                <button class="save-article-btn" id="saveArticle">
+                    ♡ Save Article
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="news.js"></script>
+</body>
+</html>

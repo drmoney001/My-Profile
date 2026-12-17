@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Enugu Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <header class="topbar">
+        <a href="#" class="logo">e<span>space</span></a>
+
+        <div class="search">
+            <span>⌕</span>
+            <input type="search" placeholder="Search E-Space...">
+        </div>
+
+        <nav class="top-actions">
+            <a href="#feed">Home</a>
+            <a href="events.html">Events</a>
+            <a href="profile.html">Profile</a>
+            <a href="profile.html" class="login-btn">Log in</a>
+        </nav>
+    </header>
+
+
+    <!-- MAIN APPLICATION -->
+    <main class="app-layout">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="user-mini">
+                <img src="icon.avif"
+     alt="ICON"
+     class="avatar post-avatar">
+                <div>
+                    <h3>Welcome!</h3>
+                    <p>Explore Enugu</p>
+                </div>
+            </div>
+
+            <p class="side-heading">MENU</p>
+
+            <a href="#" class="side-link active">⌂ <span>Home</span></a>
+            <a href="explore.html" class="side-link">◎ <span>Explore</span></a>
+            <a href="communities.html" class="side-link">♧ <span>Communities</span></a>
+            <a href="events.html" class="side-link">▦ <span>Events</span></a>
+            <a href="business.html" class="side-link">▤ <span>Businesses</span></a>
+            <a href="news.html" class="side-link">◉ <span>Enugu Updates</span></a>
+
+            <p class="side-heading">PERSONAL</p>
+
+            <a href="messages.html" class="side-link">✉ <span>Messages</span></a>
+            <a href="#profile" class="side-link">♙ <span>My Profile</span></a>
+            <a href="#settings" class="side-link">⚙ <span>Settings</span></a>
+
+            <div class="sidebar-bottom">
+                <h3>Your city. Your people.</h3>
+                <p>Everything happening around Enugu, in one space.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- CENTRAL FEED -->
+        <section class="feed" id="feed">
+
+            <div class="welcome">
+                <p class="eyebrow">YOUR CITY, CONNECTED</p>
+                <h1>Welcome to <span>E-Space.</span></h1>
+                <p>Discover people, stories, businesses and everything happening in Enugu.</p>
+            </div>
+
+            <!-- QUICK ACCESS -->
+            <div class="quick-access" id="explore">
+                <a href="communities.html" class="quick-card">
+                    <span>♧</span>
+                    <h3>Communities</h3>
+                    <p>Find your people</p>
+                </a>
+
+                <a href="events.html" class="quick-card">
+                    <span>▦</span>
+                    <h3>Events</h3>
+                    <p>What's happening?</p>
+                </a>
+
+                <a href="business.html" class="quick-card">
+                    <span>▤</span>
+                    <h3>Businesses</h3>
+                    <p>Discover local brands</p>
+                </a>
+            </div>
+
+
+            
+
+
+
+
+<!-- CREATE POST -->
+
+<div class="create-post">
+
+    <div class="composer-heading">
+        <div class="avatar">P</div>
+
+        <div>
+            <h3>Create a post</h3>
+            <p>Share something with Enugu</p>
+        </div>
+    </div>
+
+    <textarea
+        id="post-text"
+        placeholder="What's happening in Enugu?"
+        rows="4">
+    </textarea>
+
+    <!-- IMAGE PREVIEW -->
+    <div class="image-preview" id="image-preview" hidden>
+
+        <img id="preview-image" src="" alt="Selected picture">
+
+        <button type="button" id="remove-picture" class="remove-picture">
+            × Remove picture
+        </button>
+
+    </div>
+
+    <div class="composer-bottom">
+
+        <label for="post-picture" class="add-picture">
+            📷 Add Picture
+        </label>
+
+        <input
+            type="file"
+            id="post-picture"
+            accept="image/*"
+            hidden
+        >
+
+        <button type="button" class="post-btn">
+            Post
+        </button>
+
+    </div>
+
+</div>
+
+<!-- POSTS -->
+
+
+    <div class="image-preview" id="image-preview"></div>
+
+</div>
+
+            </div>
+
+
+            <!-- POSTS -->
+            <div class="section-heading">
+                <h2>Community Feed</h2>
+                <a href="#feed">See all</a>
+            </div>
+
+            <article class="post">
+                <div class="post-user">
+     <img src="apc-logo.jpg"
+     alt="APC logo"
+     class="avatar post-avatar">
+                    <div>
+                        <h3>Enugu Community</h3>
+                        <p>Community update · 2 hours ago</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+                    Welcome to E-Space! A new place for Enugu residents
+                    to connect, share ideas and discover what's happening
+                    around their city.
+                </p>
+
+                <div class="post-actions">
+                    <a href="#like">♡ Like</a>
+                    <a href="#comment">Comment</a>
+                    <a href="#share">Share</a>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="post-user">
+                    <img src="restaurant.png"
+     alt="Restaurant"
+     class="avatar post-avatar">
+                    <div>
+                        <h3>Local Business Spotlight</h3>
+                        <p>Business discovery · 5 hours ago</p>
+                    </div>
+                </div>
+
+                <p class="post-text">
+                    Do you own a business in Enugu? E-Space is a place
+                    to introduce your brand and help people discover
+                    what you offer.
+                </p>
+
+                <div class="post-actions">
+                    <a href="#like">♡ Like</a>
+                    <a href="#comment">Comment</a>
+                    <a href="#share">Share</a>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-panel">
+
+            <div class="panel-card">
+                <h3>Discover Enugu</h3>
+                <p>Explore what's happening around your city.</p>
+                <a href="#explore" class="green-link">Explore now →</a>
+            </div>
+
+            <div class="panel-card" id="events">
+                <h3>Upcoming Events</h3>
+                <div class="event-item">
+                    <span class="event-icon">▦</span>
+                    <div>
+                        <h4>Community Events</h4>
+                        <p>Discover local gatherings</p>
+                    </div>
+                </div>
+                <div class="event-item">
+                    <span class="event-icon">♫</span>
+                    <div>
+                        <h4>Social Activities</h4>
+                        <p>Connect and participate</p>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="panel-card" id="news">
+                <h3>Enugu Updates</h3>
+                <p>Stay informed about local news, developments and announcements.</p>
+                <a href="news.html" class="green-link">Read updates →</a>
+            </div>
+
+            
+
+
+<aside class="right-panel">
+
+    <!-- DISCOVER ENUGU -->
+    <section class="right-card">
+        <!-- Keep your existing Discover Enugu content here -->
+    </section>
+
+    <!-- UPCOMING EVENTS -->
+    <section class="right-card">
+        <!-- Keep your existing Upcoming Events content here -->
+    </section>
+
+    <!-- ENUGU UPDATES -->
+    <section class="right-card">
+        <!-- Keep your existing Enugu Updates content here -->
+    </section>
+
+    <!-- NOTIFICATION BELL -->
+    <footer class="site-footer">
+        <a href="notifications.html"
+           class="notification-button"
+           aria-label="Open notifications, 4 unread">
+            <span class="unread-count">4</span>
+
+            <svg viewBox="0 0 24 24" class="bell-icon" aria-hidden="true">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+                <path d="M10 21h4"></path>
+            </svg>
+        </a>
+
+        <p>© 2026 E-Space</p>
+        <p>Built for Enugu.</p>
+    </footer>
+
+</aside>
+
+
+
+
+
+
+        </aside>
+
+    </main>
+
+
+<script>
+const pictureInput = document.getElementById("post-picture");
+const imagePreview = document.getElementById("image-preview");
+const previewImage = document.getElementById("preview-image");
+const removePicture = document.getElementById("remove-picture");
+
+let selectedImageURL = null;
+
+// SELECT PICTURE
+pictureInput.addEventListener("change", function () {
+    const file = this.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        alert("Please select an image.");
+        this.value = "";
+        return;
+    }
+
+    if (selectedImageURL) {
+        URL.revokeObjectURL(selectedImageURL);
+    }
+
+    selectedImageURL = URL.createObjectURL(file);
+    previewImage.src = selectedImageURL;
+    imagePreview.hidden = false;
+});
+
+// REMOVE PICTURE
+removePicture.addEventListener("click", function () {
+    pictureInput.value = "";
+    previewImage.removeAttribute("src");
+    imagePreview.hidden = true;
+
+    if (selectedImageURL) {
+        URL.revokeObjectURL(selectedImageURL);
+        selectedImageURL = null;
+    }
+});
+</script>
+</body>
+</html>
+
+
+
+</body>
+</html>

@@ -1,0 +1,390 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f3;
+    color: #183b32;
+}
+
+.events-header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e2ebdf;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    width: 170px;
+    height: 65px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.logo span {
+    color: #8bc34a;
+}
+
+.events-header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.events-header nav a {
+    text-decoration: none;
+    color: #52665b;
+    font-weight: 600;
+}
+
+.events-header nav a.active,
+.events-header nav a:hover {
+    color: #4c922c;
+}
+
+.events-container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.events-hero {
+    background: linear-gradient(120deg, #073b32, #17634c);
+    color: white;
+    padding: 55px 40px;
+    border-radius: 22px;
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #b8f36b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.events-hero h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.events-hero h1 span {
+    color: #b8f36b;
+}
+
+.events-hero p:last-child {
+    color: #d9e9df;
+    line-height: 1.7;
+}
+
+.event-categories {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 25px 0 35px;
+}
+
+.event-categories a {
+    text-decoration: none;
+    color: #285b43;
+    background: white;
+    padding: 11px 18px;
+    border: 1px solid #d9e8d2;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.event-categories a:hover {
+    background: #073b32;
+    color: white;
+}
+
+.events-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.events-heading h2 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.events-heading p {
+    color: #758579;
+    font-size: 14px;
+}
+
+.event-count {
+    font-size: 11px;
+    color: #4c922c;
+    font-weight: bold;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.event-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e3ebdf;
+    box-shadow: 0 5px 20px rgba(7, 59, 50, 0.05);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(7, 59, 50, 0.10);
+}
+
+.event-image {
+    height: 180px;
+    display: flex;
+    align-items: flex-start;
+    padding: 18px;
+}
+
+.event-image span {
+    background: #b8f36b;
+    color: #073b32;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Live music concert */
+.concert-image {
+    background-image: url("https://www.thestar.ng/oalsejee/2023/04/Timeless-2-3.jpg");
+}
+
+
+/* Political gathering */
+.politics-image {
+    background-image: url("townhall.jpg");
+}
+
+/* New Yam Festival */
+.culture-image {
+    background-image: url("https://global.ariseplay.com/amg/www.thisdaylive.com/uploads/Screenshot_20251006-150532.jpg");
+}
+/* Community hangout */
+.community-image {
+    background-image: url("https://blog.tix.africa/content/images/2023/07/IMG_1946.jpeg");
+}
+
+.event-details {
+    padding: 22px;
+}
+
+.event-type {
+    color: #629b3e;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.event-details h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.event-description {
+    color: #758579;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 17px;
+}
+
+.event-info {
+    color: #52665b;
+    font-size: 13px;
+    margin: 9px 0;
+}
+
+.ticket-area {
+    border-top: 1px solid #e9eee6;
+    margin-top: 20px;
+    padding-top: 17px;
+}
+
+.ticket-area > div {
+    margin-bottom: 15px;
+}
+
+.ticket-area small {
+    color: #758579;
+    font-size: 12px;
+}
+
+.ticket-area h2 {
+    color: #073b32;
+    font-size: 24px;
+    margin-top: 5px;
+}
+
+.ticket-area h2 small {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.ticket-area label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.ticket-area input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c8dfbd;
+    border-radius: 9px;
+    background: #f8fbf6;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+.ticket-area input:focus {
+    border-color: #8bc34a;
+}
+
+.ticket-area button {
+    width: 100%;
+    border: none;
+    background: #073b32;
+    color: white;
+    padding: 13px;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ticket-area button:hover {
+    background: #4c922c;
+}
+
+.host-event {
+    background: #e5f0df;
+    padding: 30px;
+    border-radius: 18px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.host-event h2 {
+    margin-bottom: 8px;
+}
+
+.host-event p {
+    color: #607467;
+    font-size: 14px;
+}
+
+.host-event a {
+    background: #073b32;
+    color: white;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 9px;
+    white-space: nowrap;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #758579;
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .events-hero {
+        padding: 35px 22px;
+    }
+
+    .events-hero h1 {
+        font-size: 29px;
+    }
+
+    .events-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .host-event {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .events-header {
+        padding: 16px 20px;
+    }
+
+    .events-header nav {
+        gap: 12px;
+    }
+}
+
+
+.total-line {
+    background: #edf6e8;
+    border: 1px solid #c8dfbd;
+    border-radius: 10px;
+    padding: 13px;
+    margin: 5px 0 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #52665b;
+    font-size: 14px;
+}
+
+.total-line strong {
+    color: #073b32;
+    font-size: 19px;
+}
+
+
+.total-line {
+    background: #edf6e8;
+    border: 1px solid #c8dfbd;
+    border-radius: 10px;
+    padding: 13px;
+    margin: 5px 0 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #52665b;
+    font-size: 14px;
+}
+
+.total-line strong {
+    color: #073b32;
+    font-size: 19px;
+}
+
+

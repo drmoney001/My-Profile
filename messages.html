@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Messages</title>
+    <link rel="stylesheet" href="messages.css">
+</head>
+
+<body>
+
+    <!-- TOP HEADER -->
+    <header class="messages-header">
+
+        <a href="index.html" class="logo">e<span>space</span></a>
+
+        <div class="header-search">
+            <input type="search" placeholder="Search E-Space...">
+        </div>
+
+        <a href="notifications.html" class="header-notification">
+            <span class="header-notification-count">4</span>
+            🔔
+        </a>
+
+    </header>
+
+
+    <div class="messages-layout">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <h3 class="sidebar-heading">MENU</h3>
+
+            <a href="index.html" class="nav-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>⌕</span> Explore
+            </a>
+
+            <a href="events.html" class="nav-link">
+                <span>▦</span> Events
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>▣</span> Businesses
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>♧</span> Enugu Updates
+            </a>
+
+            <h3 class="sidebar-heading personal-heading">PERSONAL</h3>
+
+            <a href="messages.html" class="nav-link active">
+                <span>✉</span> Messages
+                <span class="sidebar-unread">5</span>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span>◉</span> My Profile
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>⚙</span> Settings
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN MESSAGES AREA -->
+        <main class="messages-main">
+
+            <div class="messages-title-row">
+
+                <div>
+                    <p class="eyebrow">STAY CONNECTED</p>
+                    <h1>Messages</h1>
+                    <p class="page-description">
+                        Connect and have conversations with people across Enugu.
+                    </p>
+                </div>
+
+                <!-- PLUS BUTTON AND DROPDOWN -->
+                <details class="create-menu">
+
+                    <summary class="plus-button">+</summary>
+
+                    <div class="create-dropdown">
+
+                        <a href="#new-chat">
+                            <span>✉</span>
+                            <div>
+                                <strong>New Chat</strong>
+                                <small>Start a personal conversation</small>
+                            </div>
+                        </a>
+
+                        <a href="#open-group">
+                            <span>👥</span>
+                            <div>
+                                <strong>Open Group</strong>
+                                <small>Create a group conversation</small>
+                            </div>
+                        </a>
+
+                        <a href="#open-channel">
+                            <span>📢</span>
+                            <div>
+                                <strong>Open Channel</strong>
+                                <small>Create a community channel</small>
+                            </div>
+                        </a>
+
+                    </div>
+
+                </details>
+
+            </div>
+
+
+            <!-- MESSAGE SEARCH -->
+            <div class="message-search">
+                <span>⌕</span>
+                <input type="search" placeholder="Search people, groups or channels...">
+            </div>
+
+
+            <!-- PERSONAL CHATS -->
+            <section class="chat-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Personal Chats</h2>
+                        <p>Your private conversations</p>
+                    </div>
+
+                    <a href="#personal-chats">See all</a>
+                </div>
+
+                <div class="chat-list">
+
+                    <a href="#chat-paul" class="chat-item">
+
+                        <div class="chat-avatar avatar-green">C</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Chinedu Okafor</h3>
+                                <span class="chat-time">10:42 AM</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Have you seen the latest update?</p>
+                                <span class="unread-badge">2</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#chat-emeka" class="chat-item">
+
+                        <div class="chat-avatar avatar-orange">E</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Emeka Nwosu</h3>
+                                <span class="chat-time">Yesterday</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Thanks, I'll be there.</p>
+                            </div>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#chat-ada" class="chat-item">
+
+                        <div class="chat-avatar avatar-purple">A</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Adaeze Eze</h3>
+                                <span class="chat-time">Monday</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Can you send me the pictures?</p>
+                                <span class="unread-badge">3</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- GROUP CHATS -->
+            <section class="chat-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Group Chats</h2>
+                        <p>Conversations with your communities</p>
+                    </div>
+
+                    <a href="#group-chats">See all</a>
+                </div>
+
+                <div class="chat-list">
+
+                    <a href="#enugu-zonal-men" class="chat-item">
+
+                        <div class="chat-avatar group-avatar">👥</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Enugu Zonal Men</h3>
+                                <span class="chat-time">11:15 AM</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Paul: Meeting starts by 4 PM.</p>
+                                <span class="unread-badge">8</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#enugu-youths" class="chat-item">
+
+                        <div class="chat-avatar group-avatar">🌍</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Enugu Youth Network</h3>
+                                <span class="chat-time">Yesterday</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Chika: Great initiative!</p>
+                            </div>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- CHANNELS -->
+            <section class="chat-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Channels</h2>
+                        <p>News, announcements and broadcasts</p>
+                    </div>
+
+                    <a href="#channels">See all</a>
+                </div>
+
+                <div class="chat-list">
+
+                    <a href="#stakeholders" class="chat-item">
+
+                        <div class="chat-avatar channel-avatar">📢</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Stakeholders</h3>
+                                <span class="chat-time">9:30 AM</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>New announcement from the channel.</p>
+                                <span class="unread-badge">4</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+
+                    <a href="#enugu-news" class="chat-item">
+
+                        <div class="chat-avatar channel-avatar">📰</div>
+
+                        <div class="chat-details">
+                            <div class="chat-name-row">
+                                <h3>Enugu News Desk</h3>
+                                <span class="chat-time">Yesterday</span>
+                            </div>
+
+                            <div class="chat-preview-row">
+                                <p>Today's top stories from Enugu.</p>
+                            </div>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <footer class="messages-footer">
+                © 2026 E-Space · Built for Enugu.
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

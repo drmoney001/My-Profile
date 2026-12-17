@@ -1,0 +1,527 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7f3;
+    color: #172b27;
+}
+
+/* HEADER */
+
+.account-header {
+    height: 75px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid #e6ebe6;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    text-decoration: none;
+    color: #073b32;
+}
+
+.logo span {
+    color: #8bc34a;
+}
+
+.account-header .logo {
+    position: relative;
+    isolation: isolate;
+}
+
+.account-header .logo::before {
+    content: "";
+    position: absolute;
+    inset: -15px -22px;
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Enugu_blank.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.18;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.back-home {
+    color: #073b32;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* MAIN LAYOUT */
+
+.account-layout {
+    min-height: calc(100vh - 75px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+/* MAP SECTION */
+
+.map-section {
+    background: #073b32;
+    color: white;
+    padding: 65px 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.eyebrow {
+    color: #a9e66c;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.map-heading h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.map-heading h1 span {
+    color: #b8f36b;
+}
+
+.map-heading > p:last-child {
+    color: #d0e2d8;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 420px;
+}
+
+/* MAP AND SIGNALS */
+
+.map-container {
+    width: 100%;
+    max-width: 420px;
+    height: 380px;
+    margin: 25px auto 10px;
+    position: relative;
+}
+
+.enugu-map {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0.85;
+    filter: brightness(0) invert(1);
+}
+
+/* SIGNAL POINTS */
+
+.signal {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signal-dot {
+    width: 11px;
+    height: 11px;
+    background: #b8f36b;
+    border: 2px solid white;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+}
+
+.signal-wave {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    background: #b8f36b;
+    border-radius: 50%;
+    opacity: 0.3;
+    animation: signalPulse 2s infinite;
+}
+
+.signal small {
+    position: absolute;
+    left: 19px;
+    top: -15px;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    text-shadow: 0 1px 4px #073b32;
+}
+
+/* SIGNAL LOCATIONS */
+
+.signal-one {
+    top: 47%;
+    left: 53%;
+}
+
+.signal-two {
+    top: 17%;
+    left: 56%;
+}
+
+.signal-three {
+    top: 37%;
+    left: 29%;
+}
+
+.signal-four {
+    top: 64%;
+    left: 49%;
+}
+
+.signal-five {
+    top: 79%;
+    left: 30%;
+}
+
+@keyframes signalPulse {
+    0% {
+        transform: scale(0.5);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+.map-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #c9ded1;
+    font-size: 12px;
+}
+
+.live-indicator {
+    width: 8px;
+    height: 8px;
+    background: #b8f36b;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #b8f36b;
+}
+
+/* FORM SECTION */
+
+.form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 8%;
+}
+
+
+   
+    .form-card {
+    background: #ffffff;
+    padding: 22px 28px;
+    border: 2px solid #8bc34a;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(7, 59, 50, 0.10);
+}
+
+
+.form-card:hover {
+    border-color: #073b32;
+    box-shadow:
+        0 0 0 6px rgba(139, 195, 74, 0.15),
+        0 18px 40px rgba(7, 59, 50, 0.18);
+}
+.form-card h2 {
+    margin: 0 0 5px;
+}
+
+.form-card p {
+    margin: 5px 0 12px;
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 11px;
+    margin: 4px 0 12px;
+    border: 1.5px solid #c8dfbd;
+    border-radius: 10px;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 3px;
+}
+
+.signup-text {
+    margin-top: 10px !important;
+}
+
+.form-card p {
+    margin: 5px 0 12px;
+}
+
+.form-card label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.form-card input {
+    width: 100%;
+    padding: 11px;
+    margin: 4px 0 12px;
+    border: 1.5px solid #c8dfbd;
+    border-radius: 10px;
+}
+
+.form-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 3px;
+}
+
+.signup-text {
+    margin-top: 10px !important;
+}
+
+.form-card input:focus {
+    border-color: #8bc34a;
+    box-shadow: 0 0 0 4px rgba(139, 195, 74, 0.15);
+    background: white;
+}
+
+.form-intro {
+    margin-bottom: 25px;
+}
+
+.form-intro h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.form-intro > p:last-child {
+    color: #849087;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* SIGN IN / SIGN UP SWITCH */
+
+input[type="radio"][name="account-tab"] {
+    display: none;
+}
+
+.tab-buttons {
+    display: flex;
+    background: #f0f4ef;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.tab-buttons label {
+    flex: 1;
+    text-align: center;
+    padding: 12px 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    color: #738077;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#signin-tab:checked ~ .tab-buttons label[for="signin-tab"],
+#signup-tab:checked ~ .tab-buttons label[for="signup-tab"] {
+    background: #073b32;
+    color: white;
+}
+
+/* FORMS */
+
+.signin-form,
+.signup-form {
+    display: none;
+}
+
+#signin-tab:checked ~ .signin-form {
+    display: block;
+}
+
+#signup-tab:checked ~ .signup-form {
+    display: block;
+}
+
+.form-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-card form > label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 9px;
+    margin-top: 15px;
+}
+
+.form-card form > input,
+.form-card form > select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e0e7df;
+    border-radius: 9px;
+    outline: none;
+    background: #fafcf9;
+    font-size: 13px;
+    color: #263a30;
+    transition: 0.3s;
+}
+
+.form-card form > input:focus,
+.form-card form > select:focus {
+    border-color: #70a83b;
+    box-shadow: 0 0 0 3px #70a83b18;
+}
+
+/* FORM OPTIONS */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0;
+    font-size: 11px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #68766c;
+}
+
+.form-options a {
+    color: #548a39;
+    text-decoration: none;
+}
+
+/* BUTTON */
+
+.submit-btn {
+    background: #073b32;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 22px;
+}
+
+.submit-btn:hover {
+    background: #0b5948;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px #073b3220;
+}
+
+/* SWITCH TEXT */
+
+.switch-text {
+    text-align: center;
+    font-size: 12px;
+    color: #879188;
+    margin-top: 25px;
+}
+
+.switch-text label {
+    color: #548a39;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.switch-text label:hover {
+    text-decoration: underline;
+}
+
+.terms {
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #a0aaa2;
+    margin-top: 28px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+    .account-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .map-section {
+        padding: 45px 8%;
+    }
+
+    .map-heading h1 {
+        font-size: 38px;
+    }
+
+    
+        .map-container {
+    width: 100%;
+    height: 170px;
+    position: relative;
+    margin-bottom: 10px;
+}
+    
+
+    .form-section {
+        padding: 35px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .account-header {
+        padding: 0 18px;
+    }
+
+    .map-heading h1 {
+        font-size: 32px;
+    }
+
+    .map-container {
+        height: 280px;
+    }
+
+    .form-card {
+        padding: 23px;
+    }
+
+    .form-intro h2 {
+        font-size: 23px;
+    }
+}

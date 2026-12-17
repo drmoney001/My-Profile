@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Space | Fashion Avenue</title>
+    <link rel="stylesheet" href="fashion.css">
+</head>
+<body>
+
+<header class="top-header">
+    <a href="../business.html" class="logo">e<span>space</span></a>
+    <div class="header-search">
+        <input type="text" placeholder="Search fashion products...">
+    </div>
+    <a href="../profile.html" class="avatar">P</a>
+</header>
+
+<div class="shop-banner">
+    <div>
+        <span class="eyebrow">E-SPACE MARKETPLACE</span>
+        <h1>Fashion Avenue</h1>
+        <p>Discover style, express yourself and find something you love.</p>
+        <a href="../business.html">← Back to all shops</a>
+    </div>
+    <div class="banner-icon">👗</div>
+</div>
+
+<main class="container">
+
+    <section class="shop-heading">
+        <div>
+            <h2>Explore Our Collection</h2>
+            <p>15 products available in this shop</p>
+        </div>
+        <span class="shop-tag">FASHION & STYLE</span>
+    </section>
+
+    <section class="product-layout">
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500&h=450&fit=crop" alt="Women's fashion outfit">
+                <div class="product-info">
+                    <small>WOMEN'S WEAR</small>
+                    <h3>Classic Ankara Dress</h3>
+                    <strong>₦18,500</strong>
+                    <button class="add-btn" onclick="addProduct('Classic Ankara Dress',18500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500&h=450&fit=crop" alt="Casual shirt">
+                <div class="product-info">
+                    <small>MEN'S WEAR</small>
+                    <h3>Casual Cotton Shirt</h3>
+                    <strong>₦12,000</strong>
+                    <button class="add-btn" onclick="addProduct('Casual Cotton Shirt',12000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&h=450&fit=crop" alt="Women's shoes">
+                <div class="product-info">
+                    <small>FOOTWEAR</small>
+                    <h3>Elegant Ladies Heels</h3>
+                    <strong>₦25,000</strong>
+                    <button class="add-btn" onclick="addProduct('Elegant Ladies Heels',25000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=450&fit=crop" alt="Fashion backpack">
+                <div class="product-info">
+                    <small>ACCESSORIES</small>
+                    <h3>Urban Travel Backpack</h3>
+                    <strong>₦22,000</strong>
+                    <button class="add-btn" onclick="addProduct('Urban Travel Backpack',22000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=450&fit=crop" alt="White T-shirt">
+                <div class="product-info">
+                    <small>MEN'S WEAR</small>
+                    <h3>Premium White T-Shirt</h3>
+                    <strong>₦8,500</strong>
+                    <button class="add-btn" onclick="addProduct('Premium White T-Shirt',8500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&h=450&fit=crop" alt="Fashion jeans">
+                <div class="product-info">
+                    <small>WOMEN'S WEAR</small>
+                    <h3>Classic Denim Jeans</h3>
+                    <strong>₦16,000</strong>
+                    <button class="add-btn" onclick="addProduct('Classic Denim Jeans',16000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=450&fit=crop" alt="Sports sneakers">
+                <div class="product-info">
+                    <small>FOOTWEAR</small>
+                    <h3>Sporty Street Sneakers</h3>
+                    <strong>₦32,000</strong>
+                    <button class="add-btn" onclick="addProduct('Sporty Street Sneakers',32000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&h=450&fit=crop" alt="Ladies handbag">
+                <div class="product-info">
+                    <small>ACCESSORIES</small>
+                    <h3>Luxury Ladies Handbag</h3>
+                    <strong>₦28,500</strong>
+                    <button class="add-btn" onclick="addProduct('Luxury Ladies Handbag',28500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=500&h=450&fit=crop" alt="Men's formal outfit">
+                <div class="product-info">
+                    <small>MEN'S WEAR</small>
+                    <h3>Formal Office Shirt</h3>
+                    <strong>₦15,000</strong>
+                    <button class="add-btn" onclick="addProduct('Formal Office Shirt',15000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&h=450&fit=crop" alt="Fashion jacket">
+                <div class="product-info">
+                    <small>MEN'S WEAR</small>
+                    <h3>Classic Denim Jacket</h3>
+                    <strong>₦35,000</strong>
+                    <button class="add-btn" onclick="addProduct('Classic Denim Jacket',35000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&h=450&fit=crop" alt="Fashion model outfit">
+                <div class="product-info">
+                    <small>WOMEN'S WEAR</small>
+                    <h3>Modern Chic Outfit</h3>
+                    <strong>₦24,000</strong>
+                    <button class="add-btn" onclick="addProduct('Modern Chic Outfit',24000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=500&h=450&fit=crop" alt="Casual shoes">
+                <div class="product-info">
+                    <small>FOOTWEAR</small>
+                    <h3>Everyday Canvas Shoes</h3>
+                    <strong>₦14,500</strong>
+                    <button class="add-btn" onclick="addProduct('Everyday Canvas Shoes',14500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1506629905607-d9c297d7e3a2?w=500&h=450&fit=crop" alt="Fashion wristwatch">
+                <div class="product-info">
+                    <small>ACCESSORIES</small>
+                    <h3>Minimalist Wristwatch</h3>
+                    <strong>₦19,500</strong>
+                    <button class="add-btn" onclick="addProduct('Minimalist Wristwatch',19500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&h=450&fit=crop" alt="Fashion clothing">
+                <div class="product-info">
+                    <small>MEN'S WEAR</small>
+                    <h3>Graphic Print T-Shirt</h3>
+                    <strong>₦10,500</strong>
+                    <button class="add-btn" onclick="addProduct('Graphic Print T-Shirt',10500,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?w=500&h=450&fit=crop" alt="Fashion handbag">
+                <div class="product-info">
+                    <small>ACCESSORIES</small>
+                    <h3>Everyday Fashion Bag</h3>
+                    <strong>₦21,000</strong>
+                    <button class="add-btn" onclick="addProduct('Everyday Fashion Bag',21000,this)">Add to Selection +</button>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- SELECTION PANEL -->
+        <aside class="selection-panel">
+            <div class="selection-title">
+                <span>🛍️</span>
+                <div>
+                    <h3>My Selection</h3>
+                    <p>Choose products to calculate your total.</p>
+                </div>
+            </div>
+
+            <div id="selected-items" class="selected-items">
+                <p class="empty-message">You haven't selected any products yet.</p>
+            </div>
+
+            <div class="total-area">
+                <span>Total estimated value</span>
+                <h2 id="total-price">₦0</h2>
+                <p>Demonstration only. No purchases or payments.</p>
+            </div>
+
+            <button class="clear-btn" onclick="clearSelection()">Clear Selection</button>
+        </aside>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 E-Space | Connecting Enugu, One Community at a Time.
+</footer>
+
+<script>
+    let selectedProducts = [];
+
+    function formatPrice(amount) {
+        return "₦" + amount.toLocaleString("en-NG");
+    }
+
+    function addProduct(name, price, button) {
+        const existing = selectedProducts.find(item => item.name === name);
+
+        if (existing) {
+            existing.quantity++;
+        } else {
+            selectedProducts.push({
+                name: name,
+                price: price,
+                quantity: 1
+            });
+        }
+
+        button.textContent = "Added ✓";
+        button.classList.add("added");
+
+        updateSelection();
+    }
+
+    function removeProduct(name) {
+        selectedProducts = selectedProducts.filter(item => item.name !== name);
+        updateSelection();
+
+        document.querySelectorAll(".add-btn").forEach(button => {
+            if (button.getAttribute("onclick").includes(name)) {
+                button.textContent = "Add to Selection +";
+                button.classList.remove("added");
+            }
+        });
+    }
+
+    function clearSelection() {
+        selectedProducts = [];
+        updateSelection();
+
+        document.querySelectorAll(".add-btn").forEach(button => {
+            button.textContent = "Add to Selection +";
+            button.classList.remove("added");
+        });
+    }
+
+    function updateSelection() {
+        const container = document.getElementById("selected-items");
+        const totalDisplay = document.getElementById("total-price");
+
+        container.innerHTML = "";
+        let total = 0;
+
+        if (selectedProducts.length === 0) {
+            container.innerHTML = '<p class="empty-message">You haven\'t selected any products yet.</p>';
+        }
+
+        selectedProducts.forEach(item => {
+            total += item.price * item.quantity;
+
+            const row = document.createElement("div");
+            row.className = "selected-item";
+
+            row.innerHTML = `
+                <div>
+                    <h4>${item.name}</h4>
+                    <p>${formatPrice(item.price)} × ${item.quantity}</p>
+                </div>
+                <div class="item-actions">
+                    <strong>${formatPrice(item.price * item.quantity)}</strong>
+                    <button onclick="removeProduct('${item.name}')">Remove</button>
+                </div>
+            `;
+
+            container.appendChild(row);
+        });
+
+        totalDisplay.textContent = formatPrice(total);
+    }
+</script>
+
+</body>
+</html>
